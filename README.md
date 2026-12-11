@@ -26,8 +26,8 @@
    git clone [https://github.com/Osamasubani2003/weatherWise.git](https://github.com/Osamasubani2003/weatherWise.git)
    cd weatherWise
 2. **Install dependencies:**
-   **npm install**
+   npm install
 3. **Run the development server:**
-   **npm start**
-**Author**
-   **Osama Al Subani — GitHub**
+   npm start
+* **Author**
+* **Osama Al Subani — GitHub**
