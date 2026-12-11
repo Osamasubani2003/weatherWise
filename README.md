@@ -30,4 +30,4 @@
 3. **Run the development server:**
    npm start
 * **Author**
-   Osama Al Subani — GitHub**
+   Osama Al Subani — GitHub
